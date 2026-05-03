@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>二手市场</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🛍️ 二手物品市场</h1>
+
+<div class="form">
+  <h2>发布商品</h2>
+
+  <input type="text" id="name" placeholder="商品名称">
+  <input type="text" id="price" placeholder="价格">
+  <input type="file" id="image" accept="image/*">
+
+  <select id="category">
+    <option value="adidas">adidas</option>
+    <option value="nike">nike</option>
+    <option value="书">书</option>
+  </select>
+
+  <button onclick="addItem()">发布</button>
+</div>
+
+<div class="form">
+  <input type="text" id="search" placeholder="🔍 搜索商品..." oninput="renderItems()">
+
+  <select id="filter" onchange="renderItems()">
+    <option value="">全部分类</option>
+    <option value="adidas">adidas</option>
+    <option value="nike">nike</option>
+    <option value="书">书</option>
+  </select>
+</div>
+
+<div id="list"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
